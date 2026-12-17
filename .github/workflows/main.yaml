@@ -4,11 +4,12 @@ on:
   push:
     branches:
       - main
-
+# Permission
 permissions:
   contents: read
   id-token: write
 
+# workflow
 jobs:
   build:
     runs-on: ubuntu-latest
