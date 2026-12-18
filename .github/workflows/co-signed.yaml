@@ -1,12 +1,15 @@
 name: End to End CI/CD Pipeline
-"on":
+on:
   workflow_dispatch:
     branches:
       - main
+      
 permissions:
   contents: read
   package: write
   id_token: write
+
+jobs:
   ci-build:
     runs-on: ubuntu-24.04
     steps:
