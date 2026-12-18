@@ -1,7 +1,7 @@
 name: Release Nodejs App
 
 on:
-  push:
+  workflow_dispatch:
     branches:
       - main
 
