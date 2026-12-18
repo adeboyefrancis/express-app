@@ -29,6 +29,14 @@ jobs:
         push: true
         tags: ${{ vars.DOCKERHUB_USERNAME }}/app:latest
 
+    - name: Install Digital Ocean CLI
+      uses: digitalocean/action-doctl@v2
+      with:
+        token: ${{ secrets.DIGITAL_OCEAN_TOKEN }}
+
+    - name: Create App Plaform
+      run: doctl app create --spec ../.do/app.yaml
+
 
     - name: Deploy app to Digital Ocean App Platform
       uses: digitalocean/app_action/deploy@v2
