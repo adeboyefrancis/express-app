@@ -30,14 +30,8 @@ jobs:
         tags: ${{ vars.DOCKERHUB_USERNAME }}/app:latest
 
 
-  deploy:
-    deploy-app:
-      runs-on: ubuntu-latest
-      steps:
-        - name: Checkout Repository
-          uses: actions/checkout@v4
+    - name: Deploy app to Digital Ocean App Platform
+      uses: digitalocean/app_action/deploy@v2
+      with:
+        token: ${{ secrets.DIGITAL_OCEAN_TOKEN }}
 
-        - name: Deploy app to Digital Ocean App Platform
-          uses: digitalocean/app_action/deploy@v2
-          with:
-            token: ${{ secrets.DIGITAL_OCEAN_TOKEN }}
