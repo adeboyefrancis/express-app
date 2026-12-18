@@ -35,7 +35,7 @@ jobs:
         token: ${{ secrets.DIGITAL_OCEAN_TOKEN }}
 
     - name: Create App Plaform
-      run: doctl app create --spec ../.do/app.yaml
+      run: doctl app create --spec ./.do/app.yaml
 
 
     - name: Deploy app to Digital Ocean App Platform
