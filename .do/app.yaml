@@ -2,10 +2,11 @@ name: express-app
 region: lon
 services:
   - name: express-app-test
-    github:
-      repo: adeboyefrancis/express-app
-      branch: main
-      deploy_on_push: true
+    image:
+      registry_type: DOCKER_HUB
+      registry: adeboyefrancis88
+      repository: app
+      tag: latestt
 
     http_port: 8080
     instance_count: 2
