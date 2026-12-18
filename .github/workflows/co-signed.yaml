@@ -1,5 +1,6 @@
+---
 name: End to End CI/CD Pipeline
-"on":
+on:
   workflow_dispatch:
     branches:
       - main
