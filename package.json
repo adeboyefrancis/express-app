@@ -4,9 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "start": "node index.js",
     "test": "jest",
     "prepare": "husky",
-    "lint": "eslint ."
+    "lint": "eslint . --max-warnings 0"
   },
   "author": "",
   "license": "ISC",
