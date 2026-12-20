@@ -17,9 +17,9 @@ jobs:
 
       - name: Install multiple Packages
         run: |
-          sudo apt update -y \
-          sudo apt install nginx -y \
-          sudo apt install nodejs npm -y \
+          sudo apt-get update -y \
+          sudo apt-get install nginx -y \
+          sudo apt-get install nodejs npm -y \
           echo "$(nginx -v)" \
           echo "$(node -v)" \
           echo "Installation completed"
