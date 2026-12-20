@@ -5,8 +5,15 @@ on:
     branches:
       - main
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
 jobs:
-  stage-0:
+  trigger:
     runs-on: ubuntu-latest
     steps:
       - name: Stage 0 - Starting Point of Pipeline
