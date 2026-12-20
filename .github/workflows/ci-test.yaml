@@ -1,0 +1,24 @@
+name: Simple CI/CD Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+# permissions:
+#     contents: read
+
+jobs:
+  set-up:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Greet User
+        run: echo "Welcome to my Github Action CI/CD Pipeline"
+
+      - name: Install multiple Packages
+        run: |
+          apt install nginx -y \
+          apt install nodejs npm -y \
+          echo "$(nginx -v)" \
+          echo "$(node -v)" \
+          echo "Installation completed"
