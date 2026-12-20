@@ -1,0 +1,13 @@
+name: CI workflow
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  stage-0:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Stage 0 - Starting Point of Pipeline
+        run: echo "Setting up baseline with PR event"
